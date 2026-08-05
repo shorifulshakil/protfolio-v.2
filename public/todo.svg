@@ -1,0 +1,11 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="To-do app icon">
+  <rect x="128" y="128" width="768" height="768" rx="96" fill="#1f2937"/>
+  <rect x="224" y="240" width="576" height="112" rx="56" fill="#111827"/>
+  <rect x="224" y="400" width="576" height="112" rx="56" fill="#111827"/>
+  <rect x="224" y="560" width="576" height="112" rx="56" fill="#111827"/>
+  <circle cx="192" cy="296" r="32" fill="#22c55e"/>
+  <circle cx="192" cy="456" r="32" fill="#38bdf8"/>
+  <circle cx="192" cy="616" r="32" fill="#facc15"/>
+  <path d="M712 524l-96 96-48-48" stroke="#fff" stroke-width="64" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M544 728l-48 48-96-96" stroke="#fff" stroke-width="64" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

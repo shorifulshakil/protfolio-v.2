@@ -1,0 +1,127 @@
+"use client";
+
+import React from "react";
+import Image from "next/image";
+import { Download, Sparkles, BookOpen, GraduationCap, Briefcase, Heart } from "lucide-react";
+
+const milestones = [
+  {
+    icon: GraduationCap,
+    title: "Education",
+    desc: "BCA(Bachelor of Computer Application)Running",
+  },
+  {
+    icon: Briefcase,
+    title: "Career Goals",
+    desc: "Seeking internship roles to deliver value in MERN Stack & Next.js systems.",
+  },
+  {
+    icon: BookOpen,
+    title: "Continuous Learning",
+    desc: "Currently mastering advanced MongoDB scaling, Next.js App router,and TypeScript.",
+  },
+  {
+    icon: Heart,
+    title: "Passions",
+    desc: "Clean component architecture, performance optimization, and accessibility.",
+  },
+];
+
+export default function About() {
+  return (
+    <section id="about" className="py-24 bg-card/20 border-y border-border/50 relative">
+      <div className="max-w-7xl mx-auto px-6">
+        
+        {/* Section Heading */}
+        <div className="text-center max-w-2xl mx-auto mb-16">
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-primary/20 bg-primary/5 text-primary text-xs font-semibold mb-3">
+            <Sparkles className="w-3.5 h-3.5" />
+            Get To Know Me
+          </div>
+          <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-4">About Me</h2>
+          <div className="h-1 w-12 bg-primary mx-auto rounded-full" />
+        </div>
+
+        {/* Content Grid */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          
+          {/* Left Side: Avatar/Graphics */}
+          <div className="lg:col-span-5 flex justify-center">
+            {/* Outer wrapper for glow + image */}
+            <div className="relative w-64 h-64 md:w-80 md:h-80 group">
+              {/* Decorative glow ring — sits BEHIND the image, never overlaps it */}
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute -inset-3 rounded-full bg-gradient-to-tr from-primary via-secondary to-primary opacity-25 blur-2xl group-hover:opacity-40 transition-opacity duration-500"
+              />
+
+              {/* Image Container — z-10 keeps it above the glow */}
+              <div className="relative z-10 w-full h-full rounded-full border-2 border-primary/30 bg-card overflow-hidden shadow-2xl">
+                <Image
+                  src="/Bibek.jpg"
+                  alt="Bibek Kumar Chaudhary"
+                  fill
+                  sizes="(max-width: 768px) 256px, 320px"
+                  priority
+                  quality={100}
+                  className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+            </div>
+          </div>
+
+          {/* Right Side: Narrative */}
+          <div className="lg:col-span-7 text-left">
+            <h3 className="text-2xl font-bold mb-4 text-foreground">
+              Junior Full-Stack Developer on a mission to build impactful web tools
+            </h3>
+            
+            <p className="text-muted mb-6 leading-relaxed">
+              I am a beginner MERN Stack Developer specializing in TypeScript, Next.js (App Router), React, Node.js, and MongoDB. I enjoy creating fluid, accessible web user interfaces and secure, type-safe REST APIs. 
+            </p>
+
+            <p className="text-muted mb-8 leading-relaxed">
+              My approach focuses on clean modular architectures and secure coding patterns. I use Zod for validation, implement proper route protections, and avoid code smells to keep products production-ready.
+            </p>
+
+            {/* Grid of Milestones */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-8">
+              {milestones.map((item, idx) => {
+                const Icon = item.icon;
+                return (
+                  <div key={idx} className="flex gap-4 items-start p-4 rounded-xl border border-border bg-card/40">
+                    <div className="p-2 rounded-lg bg-primary/10 text-primary mt-0.5 shrink-0">
+                      <Icon className="w-4.5 h-4.5" />
+                    </div>
+                    <div>
+                      <h4 className="font-semibold text-sm text-foreground mb-1">{item.title}</h4>
+                      <p className="text-xs text-muted leading-relaxed">{item.desc}</p>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+
+            {/* Resume Call-to-action */}
+            <div className="flex flex-col sm:flex-row items-center gap-4">
+              <a
+                href="/resume.pdf"
+                download="Bibek_Kumar_Chaudhary_Resume.pdf"
+                className="flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl text-sm font-semibold text-white bg-primary hover:bg-primary/95 hover:shadow-lg hover:shadow-primary/20 transition-all duration-200 w-full sm:w-auto"
+              >
+                Download My Resume
+                <Download className="w-4 h-4" />
+              </a>
+              <span className="text-xs text-muted">
+                PDF format · 120 KB
+              </span>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  );
+}
