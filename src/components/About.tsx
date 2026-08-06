@@ -13,12 +13,12 @@ const milestones = [
   {
     icon: Briefcase,
     title: "Career Goals",
-    desc: "Seeking internship roles to deliver value in MERN Stack & Next.js systems.",
+    desc: "Seeking internship roles to deliver value in Flutter Development Area.",
   },
   {
     icon: BookOpen,
     title: "Continuous Learning",
-    desc: "Currently mastering advanced MongoDB scaling, Next.js App router,and TypeScript.",
+    desc: "Currently mastering advanced Flutter development, Dart, and mobile app design.",
   },
   {
     icon: Heart,
@@ -58,8 +58,8 @@ export default function About() {
               {/* Image Container — z-10 keeps it above the glow */}
               <div className="relative z-10 w-full h-full rounded-full border-2 border-primary/30 bg-card overflow-hidden shadow-2xl">
                 <Image
-                  src="/Bibek.jpg"
-                  alt="Bibek Kumar Chaudhary"
+                  src="/Shoriful.jpg"
+                  alt="Shoriful Shakil "
                   fill
                   sizes="(max-width: 768px) 256px, 320px"
                   priority
@@ -73,15 +73,16 @@ export default function About() {
           {/* Right Side: Narrative */}
           <div className="lg:col-span-7 text-left">
             <h3 className="text-2xl font-bold mb-4 text-foreground">
-              Junior Full-Stack Developer on a mission to build impactful web tools
+              Junior Flutter Developer on a mission to build impactful mobile applications
             </h3>
             
             <p className="text-muted mb-6 leading-relaxed">
-              I am a beginner MERN Stack Developer specializing in TypeScript, Next.js (App Router), React, Node.js, and MongoDB. I enjoy creating fluid, accessible web user interfaces and secure, type-safe REST APIs. 
+              I am a beginner Flutter Developer specializing in Flutter, Dart, Firebase, REST APIs, and MongoDB. I enjoy building responsive, cross-platform mobile applications with clean, user-friendly interfaces and developing secure, scalable backend services that deliver smooth and reliable user experiences.
+
             </p>
 
             <p className="text-muted mb-8 leading-relaxed">
-              My approach focuses on clean modular architectures and secure coding patterns. I use Zod for validation, implement proper route protections, and avoid code smells to keep products production-ready.
+My approach focuses on clean, modular architecture and secure coding practices. I follow best practices for state management, write reusable and maintainable code, implement proper authentication and authorization, and integrate REST APIs efficiently to build scalable, production-ready Flutter applications.
             </p>
 
             {/* Grid of Milestones */}
@@ -106,7 +107,7 @@ export default function About() {
             <div className="flex flex-col sm:flex-row items-center gap-4">
               <a
                 href="/resume.pdf"
-                download="Bibek_Kumar_Chaudhary_Resume.pdf"
+                download="Shoriful_Shakil_Resume.pdf"
                 className="flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl text-sm font-semibold text-white bg-primary hover:bg-primary/95 hover:shadow-lg hover:shadow-primary/20 transition-all duration-200 w-full sm:w-auto"
               >
                 Download My Resume

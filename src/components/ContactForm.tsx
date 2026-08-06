@@ -118,7 +118,7 @@ export default function ContactForm() {
                       href="mailto:alex.carter.dev@gmail.com"
                       className="text-sm font-semibold hover:text-primary transition-colors duration-200"
                     >
-                      chaudharybivek56@gmail.com
+                      shorif.work01@gmail.com
                     </a>
                   </div>
                 </div>
@@ -131,7 +131,7 @@ export default function ContactForm() {
                   <div>
                     <span className="text-xs font-bold text-muted block mb-1">Location</span>
                     <span className="text-sm font-semibold text-foreground">
-                      Lokanthali,Bakthapur
+                      Uttara , Dhaka-1230
                     </span>
                   </div>
                 </div>

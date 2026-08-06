@@ -20,13 +20,13 @@ export default function Footer() {
             B
           </span>
           <span className="text-sm font-bold text-foreground">
-            Bibek Kumar Chaudhary Portfolio
+            Shoriful Shakil
           </span>
         </div>
 
         {/* Copyright */}
         <p className="text-xs text-muted text-center md:text-left">
-          &copy; {currentYear} Bibek Kumar Chaudhary. All rights reserved. Built securely with Next.js & Tailwind CSS.
+          &copy; {currentYear} Shoriful Shakil. All rights reserved. Built securely with Next.js & Tailwind CSS.
         </p>
 
         {/* Socials & Scroll to Top */}

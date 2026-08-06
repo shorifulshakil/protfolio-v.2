@@ -14,31 +14,29 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Bibek Kumar Chaudhary | MERN Stack & Next.js Developer",
-  description: "Portfolio of Bibek Kumar Chaudhary, a beginner MERN Stack & Next.js Developer specializing in React, TypeScript, Node.js, and MongoDB. View projects, skills, and download resume.",
+  title: "Shoriful Shakil | Flutter Developer",
+  description: "Portfolio of Shoriful Shakil, a beginner Flutter Developer specializing in Dart, Flutter, and mobile app development. View projects, skills, and download resume.",
   keywords: [
-    "MERN Stack Developer",
-    "React Developer",
-    "Next.js Developer",
-    "TypeScript Developer",
-    "Node.js Developer",
+    "Flutter Developer",
+    "Dart Developer",
+    "Mobile App Developer",
+    "Data Analyst",
     "MongoDB",
     "Web Developer Portfolio",
     "Front-End Developer",
-    "Full-Stack Developer"
   ],
-  authors: [{ name: "Bibek Kumar Chaudhary" }],
+  authors: [{ name: "Shoriful Shakil" }],
   openGraph: {
-    title: "Bibek Kumar Chaudhary | MERN Stack & Next.js Developer Portfolio",
-    description: "Portfolio of Bibek Kumar Chaudhary, a beginner MERN Stack & Next.js Developer. Explore clean full-stack web applications.",
+    title: "Shoriful Shakil | Flutter Developer Portfolio",
+    description: "Portfolio of Shoriful Shakil, a beginner Flutter Developer. Explore clean mobile applications.",
     type: "website",
     locale: "en_US",
-    siteName: "Bibek Kumar Chaudhary Portfolio",
+    siteName: "Shoriful Shakil Portfolio",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Bibek Kumar Chaudhary | MERN Stack & Next.js Developer",
-    description: "Portfolio of Bibek Kumar Chaudhary, a beginner MERN Stack & Next.js Developer.",
+    title: "Shoriful Shakil | Flutter Developer",
+    description: "Portfolio of Shoriful Shakil, a beginner Flutter Developer.",
   },
 };
 
