@@ -39,7 +39,7 @@ const projectsData: Project[] = [
 ];
 
 const categories = [
-  { id: "all", label: "All Work" },
+  { id: "all", label: "All" },
   { id: "mern", label: "MERN Stack" },
   { id: "next", label: "Next.js & React" },
   { id: "api", label: "APIs & Backend" },
