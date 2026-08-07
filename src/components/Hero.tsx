@@ -37,7 +37,7 @@ export default function Hero() {
             transition={{ duration: 0.5, delay: 0.15 }}
             className="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight mb-6 leading-tight"
           >
-            Hi, I&apos;m <span className="text-primary">Bibek Kumar Chaudhary</span>
+            Hi, I&apos;m <span className="text-primary">Shoriful Shakil</span>
             <br />
             Crafting Sleek <span className="gradient-text">MERN & Next.js</span> Apps
           </motion.h1>
@@ -68,7 +68,7 @@ export default function Hero() {
 
             <a
               href="/resume.pdf"
-              download="Bibek_Kumar_Chaudhary_Resume.pdf"
+              download="Shoriful_Shakil_Resume.pdf"
               className="flex items-center justify-center gap-2 px-6 py-3.5 w-full sm:w-auto rounded-xl text-sm font-semibold border border-border bg-card hover:bg-muted/30 text-foreground transition-all duration-200"
             >
               Download Resume
@@ -156,7 +156,7 @@ export default function Hero() {
               <code>
                 <span className="text-indigo-400">const</span>{" "}
                 <span className="text-teal-400">developer</span> = {"{"}
-                {"\n"}  name: <span className="text-emerald-400">&quot;Bibek Kumar Chaudhary&quot;</span>,
+                {"\n"}  name: <span className="text-emerald-400">&quot;Shoriful Shakil&quot;</span>,
                 {"\n"}  role: <span className="text-emerald-400">&quot;MERN Stack Developer&quot;</span>,
                 {"\n"}  skills: [
                 {"\n"}    <span className="text-emerald-400">&quot;TypeScript&quot;</span>,{" "}

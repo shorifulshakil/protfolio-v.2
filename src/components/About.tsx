@@ -59,7 +59,7 @@ export default function About() {
               <div className="relative z-10 w-full h-full rounded-full border-2 border-primary/30 bg-card overflow-hidden shadow-2xl">
                 <Image
                   src="/Shoriful.jpg"
-                  alt="Shoriful Shakil "
+                  alt="Shoriful Shakil"
                   fill
                   sizes="(max-width: 768px) 256px, 320px"
                   priority

@@ -75,13 +75,10 @@ export default function Navbar() {
         {/* Logo */}
         <a href="#home" className="flex items-center gap-2 group">
           <span className="w-8 h-8 rounded-lg bg-gradient-to-tr from-primary to-secondary flex items-center justify-center text-white font-bold text-base shadow-md group-hover:scale-105 transition-transform duration-200">
-            B
+            S
           </span>
           <span className="text-xl font-bold tracking-tight text-foreground">
-            Bibek<span className="text-primary font-extrabold">.</span>
-            <span className="text-sm font-normal text-muted block md:inline md:ml-1.5 md:before:content-['|'] md:before:mr-1.5">
-              MERN Stack
-            </span>
+            Shoriful Shakil
           </span>
         </a>
 

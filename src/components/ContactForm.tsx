@@ -170,7 +170,7 @@ export default function ContactForm() {
                     <div>
                       <h4 className="font-bold text-sm">Message Sent!</h4>
                       <p className="text-xs mt-1 leading-relaxed">
-                        Thank you for reaching out, Bibek. Your message has been sent successfully. I will get back to you shortly!
+                        Thank you for reaching out, Shoriful. Your message has been sent successfully. I will get back to you shortly!
                       </p>
                     </div>
                   </motion.div>
