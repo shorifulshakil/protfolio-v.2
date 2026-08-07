@@ -20,7 +20,7 @@ const projectsData: Project[] = [
     title: "ToDo Project",
     description:
       "A modern task management app for planning daily work, tracking priorities, and completing tasks with ease. Includes category-based task filtering, editable to-do items, completion tracking, and responsive UI with smooth interactions.",
-    image: "/todo.svg",
+    image: "/Shakil.jpg",
     tags: ["Next.js", "TypeScript", "Tailwind CSS", "Zod", "Framer Motion", "Vercel"],
     category: "next",
     github: "https://github.com/Bivek0777/To-Do-project",
@@ -30,7 +30,7 @@ const projectsData: Project[] = [
     title: "Sipalaya Clone",
     description:
       "A responsive clone of the Sipalaya website, rebuilt with modern UI, clean layout, and performance-optimized Next.js features for a polished demo experience.",
-    image: "/taskflow.png",
+    image: "/Shakil.jpg",
     tags: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
     category: "next",
     github: "https://github.com/Bivek0777/Sipalaya-Clone.git",
