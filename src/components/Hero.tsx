@@ -39,7 +39,7 @@ export default function Hero() {
           >
             Hi, I&apos;m <span className="text-primary">Shoriful Shakil</span>
             <br />
-            Crafting Sleek <span className="gradient-text">MERN & Next.js</span> Apps
+            Crafting Sleek <span className="gradient-text">Flutter Developer</span>
           </motion.h1>
 
           <motion.p
