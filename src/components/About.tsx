@@ -8,7 +8,7 @@ const milestones = [
   {
     icon: GraduationCap,
     title: "Education",
-    desc: "BCA(Bachelor of Computer Application)Running",
+    desc: "BCSE(Bachelor of Computer Science and Engineering)Running",
   },
   {
     icon: Briefcase,
