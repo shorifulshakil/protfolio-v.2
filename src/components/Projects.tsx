@@ -1,8 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import Image from "next/image";
-import { ExternalLink, Layers, Sparkles } from "lucide-react";
+import { ExternalLink, Layers } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
 type Project = {
