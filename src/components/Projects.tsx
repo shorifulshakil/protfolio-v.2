@@ -16,24 +16,43 @@ type Project = {
 
 const projectsData: Project[] = [
   {
-    title: "ToDo Project",
+    title: "eBazarHut",
     description:
-      "A modern task management app for planning daily work, tracking priorities, and completing tasks with ease. Includes category-based task filtering, editable to-do items, completion tracking, and responsive UI with smooth interactions.",
+      "A modernonline shop management system built with the MERN stack, featuring a sleek UI, robust backend, and seamless user experience for efficient product management.",
     image: "/Shakil.jpg",
-    tags: ["Next.js", "TypeScript", "Tailwind CSS", "Zod", "Framer Motion", "Vercel"],
+    tags: ["C#", "TypeScript", "Python", "PLpgSQL", ".NET Framework", "Vercel"],
     category: "next",
-    github: "https://github.com/Bivek0777/To-Do-project",
-    live: "https://to-do-project-lnkhx3gac-bivek7s-projects.vercel.app",
+    github: "https://github.com/shorifulshakil/eBazarHut--C--Project",
+    live: "https://shorifulshakil/eBazarHut--C--Project.vercel.app",
   },
   {
-    title: "Sipalaya Clone",
+    title: "UniversityBusTracking",
     description:
-      "A responsive clone of the Sipalaya website, rebuilt with modern UI, clean layout, and performance-optimized Next.js features for a polished demo experience.",
+      "A web-based bus tracking system developed using React.js and Next.js, designed to help university students and staff track buses in real time. The system provides an easy-to-use interface for viewing bus locations, routes, schedules, and essential transportation information.",
     image: "/Shakil.jpg",
     tags: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
     category: "next",
-    github: "https://github.com/Bivek0777/Sipalaya-Clone.git",
-    live: "https://sipalaya-clone-rho.vercel.app/",
+    github: "https://github.com/shorifulshakil/UniversityBusTracking",
+    live: "https:shorifulshakil/UniversityBusTracking.app/",
+  },
+  {
+    title: "Event-Management-Project-",
+    description:
+      "A web-based event management system developed using PHP, MySQL, and HTML, allowing users to register, log in, browse and book events, make payments, and manage their profiles. The system also includes event management and booking-related functionalities.",
+    image: "/Shakil.jpg",
+    tags: ["PHP", "MySQL", "CSS", "Vercel"],
+    category: "next",
+    github: "https://github.com/shorifulshakil/Event-Management-Project-",
+    
+  },
+  {
+    title: "Sifat-Enterprise-",
+    description:
+      "A system analysis and design project focused on analyzing business processes, identifying system requirements, and designing an efficient information system to improve organizational workflow and management.",
+    image: "/Shakil.jpg",
+    tags: ["Java Script", "TypeScript", "PLpgSQL", "Vercel"],
+    category: "next",
+    github: "https://github.com/shorifulshakil/system-Analysis-project---sifat-enterprise-",
   },
 ];
 
