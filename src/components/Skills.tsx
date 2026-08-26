@@ -28,7 +28,7 @@ const skillCategories: SkillCategory[] = [
       { name: "TypeScript", level: "Intermediate", percentage: 80 },
       { name: "React.js", level: "Advanced", percentage: 95 },
       { name: "HTML5 / CSS3", level: "Advanced", percentage: 95 },
-      { name: "Redux Toolkit", level: "Beginner", percentage: 65 },
+      
     ],
   },
   {
@@ -49,10 +49,9 @@ const skillCategories: SkillCategory[] = [
     label: "Tools & Utilities",
     icon: Wrench,
     skills: [
-      { name: "Git & GitHub", level: "Advanced", percentage: 88 },
+      { name: "Git & GitHub", level: "Advanced", percentage: 90 },
       { name: "VS Code", level: "Advanced", percentage: 95 },
       { name: "Postman", level: "Advanced", percentage: 90 },
-      { name: "NPM / Yarn", level: "Advanced", percentage: 90 },
       { name: "Vercel / Render", level: "Intermediate", percentage: 80 },
       { name: "Zod / Hook Form", level: "Intermediate", percentage: 85 },
     ],
