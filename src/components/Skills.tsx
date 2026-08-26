@@ -23,10 +23,10 @@ const skillCategories: SkillCategory[] = [
     label: "Frontend Development",
     icon: Laptop,
     skills: [
-      { name: "React.js", level: "Advanced", percentage: 90 },
+      { name: "Flutter", level: "Advanced", percentage: 90 },
       { name: "Next.js (App Router)", level: "Advanced", percentage: 85 },
       { name: "TypeScript", level: "Intermediate", percentage: 80 },
-      { name: "Tailwind CSS", level: "Advanced", percentage: 95 },
+      { name: "React.js", level: "Advanced", percentage: 95 },
       { name: "HTML5 / CSS3", level: "Advanced", percentage: 95 },
       { name: "Redux Toolkit", level: "Beginner", percentage: 65 },
     ],
