@@ -58,12 +58,11 @@ export default function About() {
               {/* Image Container — z-10 keeps it above the glow */}
               <div className="relative z-10 w-full h-full rounded-full border-2 border-primary/30 bg-card overflow-hidden shadow-2xl">
                 <Image
-                  src="/Shakil.jpg"
+                  src="/avatar.png"
                   alt="Shoriful Shakil"
                   fill
                   sizes="(max-width: 768px) 256px, 320px"
                   priority
-                  quality={100}
                   className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
                 />
               </div>

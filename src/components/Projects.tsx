@@ -11,7 +11,7 @@ type Project = {
   tags: string[];
   category: "mern" | "next" | "api";
   github: string;
-  live: string;
+  live?: string;
 };
 
 const projectsData: Project[] = [
@@ -19,37 +19,34 @@ const projectsData: Project[] = [
     title: "eBazarHut",
     description:
       "A modernonline shop management system built with the MERN stack, featuring a sleek UI, robust backend, and seamless user experience for efficient product management.",
-    image: "/Shakil.jpg",
+    image: "/avatar.png",
     tags: ["C#", "TypeScript", "Python", "PLpgSQL", ".NET Framework", "Vercel"],
     category: "next",
     github: "https://github.com/shorifulshakil/eBazarHut--C--Project",
-    live: "https://shorifulshakil/eBazarHut--C--Project.vercel.app",
   },
   {
     title: "UniversityBusTracking",
     description:
       "A web-based bus tracking system developed using React.js and Next.js, designed to help university students and staff track buses in real time. The system provides an easy-to-use interface for viewing bus locations, routes, schedules, and essential transportation information.",
-    image: "/Shakil.jpg",
+    image: "/avatar.png",
     tags: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
     category: "next",
     github: "https://github.com/shorifulshakil/UniversityBusTracking",
-    live: "https:shorifulshakil/UniversityBusTracking.app/",
   },
   {
     title: "Event-Management-Project-",
     description:
       "A web-based event management system developed using PHP, MySQL, and HTML, allowing users to register, log in, browse and book events, make payments, and manage their profiles. The system also includes event management and booking-related functionalities.",
-    image: "/Shakil.jpg",
+    image: "/avatar.png",
     tags: ["PHP", "MySQL", "CSS", "Vercel"],
     category: "next",
     github: "https://github.com/shorifulshakil/Event-Management-Project-",
-    
   },
   {
     title: "Sifat-Enterprise-",
     description:
       "A system analysis and design project focused on analyzing business processes, identifying system requirements, and designing an efficient information system to improve organizational workflow and management.",
-    image: "/Shakil.jpg",
+    image: "/avatar.png",
     tags: ["Java Script", "TypeScript", "PLpgSQL", "Vercel"],
     category: "next",
     github: "https://github.com/shorifulshakil/system-Analysis-project---sifat-enterprise-",
@@ -119,7 +116,7 @@ export default function Projects() {
                   animate={{ opacity: 1, scale: 1 }}
                   exit={{ opacity: 0, scale: 0.9 }}
                   transition={{ duration: 0.3 }}
-                  key={project.title}
+                  key={project.github}
                   className="group flex flex-col rounded-2xl border border-border bg-card overflow-hidden hover:shadow-xl hover:border-primary/20 transition-all duration-300 h-full"
                 >
                   
@@ -169,14 +166,16 @@ export default function Projects() {
                           </svg>
                           Code
                         </a>
-                        <a
-                          href={project.live}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="flex items-center gap-1.5 text-xs font-semibold text-muted hover:text-primary transition-colors duration-200 ml-auto"
-                        >
-                          Live Demo <ExternalLink className="w-3.5 h-3.5" />
-                        </a>
+                        {project.live && (
+                          <a
+                            href={project.live}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="flex items-center gap-1.5 text-xs font-semibold text-muted hover:text-primary transition-colors duration-200 ml-auto"
+                          >
+                            Live Demo <ExternalLink className="w-3.5 h-3.5" />
+                          </a>
+                        )}
                       </div>
                     </div>
 
