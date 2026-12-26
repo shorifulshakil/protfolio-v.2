@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D1B2A"/>
+      <stop offset="1" stop-color="#13283A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="704" y1="195" x2="1110" y2="555" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect x="43" y="40" width="1114" height="595" rx="26" fill="#0A1421" stroke="#263B4B" stroke-width="2"/>
+  <path d="M69 66c0-14.36 11.64-26 26-26h1062v68H69V66Z" fill="#122235"/>
+  <rect x="90" y="57" width="34" height="34" rx="10" fill="#0F766E"/>
+  <path d="M99 68h16v13H99zM103 64v4m8-4v4" stroke="#99F6E4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="137" y="80" fill="#E2E8F0" font-family="Arial,sans-serif" font-size="18" font-weight="700">Sifat Enterprise</text>
+  <text x="742" y="78" fill="#94A3B8" font-family="Arial,sans-serif" font-size="12">Overview</text>
+  <text x="823" y="78" fill="#94A3B8" font-family="Arial,sans-serif" font-size="12">Operations</text>
+  <text x="916" y="78" fill="#94A3B8" font-family="Arial,sans-serif" font-size="12">Reports</text>
+  <circle cx="1075" cy="74" r="17" fill="#254055"/>
+  <circle cx="1075" cy="70" r="6" fill="#5EEAD4"/>
+  <path d="M1065 85c2-7 18-7 20 0" stroke="#5EEAD4" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="93" y="145" fill="#F1F5F9" font-family="Arial,sans-serif" font-size="25" font-weight="700">Business operations</text>
+  <text x="93" y="172" fill="#8FA3B4" font-family="Arial,sans-serif" font-size="13">System analysis and enterprise workflow overview.</text>
+  <rect x="93" y="197" width="1014" height="113" rx="16" fill="#122436" stroke="#243C4E"/>
+  <text x="118" y="228" fill="#94A3B8" font-family="Arial,sans-serif" font-size="12">WORKFLOW HEALTH</text>
+  <text x="118" y="271" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="26" font-weight="700">Operations running smoothly</text>
+  <circle cx="1060" cy="251" r="30" fill="#0F3D3D"/>
+  <path d="m1047 251 9 9 18-20" stroke="#5EEAD4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="93" y="331" width="233" height="103" rx="15" fill="#122436" stroke="#243C4E"/>
+  <text x="115" y="361" fill="#94A3B8" font-family="Arial,sans-serif" font-size="12">ACTIVE PROJECTS</text>
+  <text x="115" y="404" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="30" font-weight="700">24</text>
+  <path d="m255 401 13-13 12 7 20-24" stroke="#2DD4BF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="342" y="331" width="233" height="103" rx="15" fill="#122436" stroke="#243C4E"/>
+  <text x="364" y="361" fill="#94A3B8" font-family="Arial,sans-serif" font-size="12">TASKS COMPLETED</text>
+  <text x="364" y="404" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="30" font-weight="700">186</text>
+  <rect x="490" y="382" width="54" height="7" rx="3.5" fill="#1E3A4C"/>
+  <rect x="490" y="382" width="41" height="7" rx="3.5" fill="#60A5FA"/>
+  <rect x="591" y="331" width="233" height="103" rx="15" fill="#122436" stroke="#243C4E"/>
+  <text x="613" y="361" fill="#94A3B8" font-family="Arial,sans-serif" font-size="12">TEAM CAPACITY</text>
+  <text x="613" y="404" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="30" font-weight="700">82%</text>
+  <circle cx="779" cy="386" r="22" stroke="#254154" stroke-width="7"/>
+  <path d="M779 364a22 22 0 0 1 19 33" stroke="#2DD4BF" stroke-width="7" stroke-linecap="round"/>
+  <rect x="840" y="331" width="267" height="103" rx="15" fill="#122436" stroke="#243C4E"/>
+  <text x="862" y="361" fill="#94A3B8" font-family="Arial,sans-serif" font-size="12">ON-TIME DELIVERY</text>
+  <text x="862" y="404" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="30" font-weight="700">96%</text>
+  <path d="m1011 402 14-18 12 7 18-26" stroke="#A78BFA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="93" y="453" width="600" height="152" rx="15" fill="#122436" stroke="#243C4E"/>
+  <text x="117" y="483" fill="#E2E8F0" font-family="Arial,sans-serif" font-size="15" font-weight="700">Team workflow</text>
+  <text x="117" y="505" fill="#8296A8" font-family="Arial,sans-serif" font-size="11">Current work across departments</text>
+  <rect x="119" y="527" width="104" height="52" rx="10" fill="#1C3445"/>
+  <circle cx="139" cy="545" r="5" fill="#60A5FA"/>
+  <text x="151" y="549" fill="#DCE7EF" font-family="Arial,sans-serif" font-size="10" font-weight="700">Planning</text>
+  <text x="134" y="568" fill="#8FA3B4" font-family="Arial,sans-serif" font-size="9">12 tasks</text>
+  <path d="M230 553h28" stroke="#557188" stroke-width="2" stroke-linecap="round"/>
+  <path d="m253 548 6 5-6 5" stroke="#557188" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="266" y="527" width="104" height="52" rx="10" fill="#1C3445"/>
+  <circle cx="286" cy="545" r="5" fill="#FBBF24"/>
+  <text x="298" y="549" fill="#DCE7EF" font-family="Arial,sans-serif" font-size="10" font-weight="700">In progress</text>
+  <text x="281" y="568" fill="#8FA3B4" font-family="Arial,sans-serif" font-size="9">8 tasks</text>
+  <path d="M377 553h28" stroke="#557188" stroke-width="2" stroke-linecap="round"/>
+  <path d="m400 548 6 5-6 5" stroke="#557188" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="413" y="527" width="104" height="52" rx="10" fill="#1C3445"/>
+  <circle cx="433" cy="545" r="5" fill="#A78BFA"/>
+  <text x="445" y="549" fill="#DCE7EF" font-family="Arial,sans-serif" font-size="10" font-weight="700">Review</text>
+  <text x="428" y="568" fill="#8FA3B4" font-family="Arial,sans-serif" font-size="9">5 tasks</text>
+  <path d="M524 553h28" stroke="#557188" stroke-width="2" stroke-linecap="round"/>
+  <path d="m547 548 6 5-6 5" stroke="#557188" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="560" y="527" width="104" height="52" rx="10" fill="#1C3445"/>
+  <circle cx="580" cy="545" r="5" fill="#2DD4BF"/>
+  <text x="592" y="549" fill="#DCE7EF" font-family="Arial,sans-serif" font-size="10" font-weight="700">Complete</text>
+  <text x="575" y="568" fill="#8FA3B4" font-family="Arial,sans-serif" font-size="9">31 tasks</text>
+  <rect x="709" y="453" width="398" height="152" rx="15" fill="#122436" stroke="#243C4E"/>
+  <text x="733" y="483" fill="#E2E8F0" font-family="Arial,sans-serif" font-size="15" font-weight="700">Weekly performance</text>
+  <text x="733" y="505" fill="#8296A8" font-family="Arial,sans-serif" font-size="11">Work completed this month</text>
+  <path d="M746 574h330M746 544h330M746 514h330" stroke="#20394C" stroke-width="1"/>
+  <path d="m763 564 43-18 44 8 43-34 44 14 42-27 44 5 42-23" stroke="url(#accent)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1023" cy="494" r="5" fill="#2DD4BF"/>
+  <circle cx="979" cy="489" r="5" fill="#2DD4BF"/>
+  <circle cx="936" cy="516" r="5" fill="#2DD4BF"/>
+</svg>

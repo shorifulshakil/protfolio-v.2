@@ -58,7 +58,7 @@ export default function About() {
               {/* Image Container — z-10 keeps it above the glow */}
               <div className="relative z-10 w-full h-full rounded-full border-2 border-primary/30 bg-card overflow-hidden shadow-2xl">
                 <Image
-                  src="/avatar.png"
+                  src="/my-new-photo.jpg"
                   alt="Shoriful Shakil"
                   fill
                   sizes="(max-width: 768px) 256px, 320px"

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#231342"/>
+      <stop offset="1" stop-color="#40205D"/>
+    </linearGradient>
+    <linearGradient id="feature" x1="495" y1="170" x2="1110" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#DB2777"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1080" cy="100" r="180" fill="#A855F7" fill-opacity=".1"/>
+  <circle cx="130" cy="620" r="190" fill="#EC4899" fill-opacity=".08"/>
+  <rect x="44" y="38" width="1112" height="599" rx="26" fill="#170E2C" stroke="#583577" stroke-width="2"/>
+  <path d="M70 64c0-14.36 11.64-26 26-26h1060v70H70V64Z" fill="#21143B"/>
+  <circle cx="103" cy="73" r="17" fill="#7C3AED"/>
+  <path d="M96 73h14m-7-7v14" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="132" y="80" fill="#F5F3FF" font-family="Arial,sans-serif" font-size="19" font-weight="700">Gatherly</text>
+  <text x="706" y="78" fill="#C4B5FD" font-family="Arial,sans-serif" font-size="13">Discover</text>
+  <text x="794" y="78" fill="#C4B5FD" font-family="Arial,sans-serif" font-size="13">My bookings</text>
+  <text x="916" y="78" fill="#C4B5FD" font-family="Arial,sans-serif" font-size="13">For organizers</text>
+  <rect x="1042" y="53" width="87" height="38" rx="19" fill="#7C3AED"/>
+  <text x="1060" y="77" fill="white" font-family="Arial,sans-serif" font-size="12" font-weight="700">Sign in</text>
+  <text x="86" y="153" fill="#F5F3FF" font-family="Arial,sans-serif" font-size="27" font-weight="700">Find your next great experience</text>
+  <text x="86" y="181" fill="#B9A9D5" font-family="Arial,sans-serif" font-size="14">Discover events, reserve your spot, and make it memorable.</text>
+  <rect x="86" y="202" width="1030" height="226" rx="20" fill="url(#feature)"/>
+  <circle cx="975" cy="274" r="99" fill="#FBCFE8" fill-opacity=".15"/>
+  <circle cx="1040" cy="368" r="128" fill="#E9D5FF" fill-opacity=".15"/>
+  <path d="M824 360c28-64 75-101 130-99 51 1 83 37 131 20" stroke="#FDE68A" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 13"/>
+  <circle cx="874" cy="303" r="30" fill="#FDE68A"/>
+  <path d="M874 285v18l12 8" stroke="#92400E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1037" cy="281" r="24" fill="#FBCFE8"/>
+  <path d="M1037 267v14l9 6" stroke="#9D174D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="122" y="260" fill="#FDE68A" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2">THIS WEEK'S HIGHLIGHT</text>
+  <text x="122" y="306" fill="white" font-family="Arial,sans-serif" font-size="33" font-weight="700">Campus nights,</text>
+  <text x="122" y="347" fill="white" font-family="Arial,sans-serif" font-size="33" font-weight="700">live music &amp; more</text>
+  <text x="122" y="381" fill="#F3E8FF" font-family="Arial,sans-serif" font-size="14">Browse local events and save your seat in seconds.</text>
+  <rect x="122" y="397" width="136" height="34" rx="17" fill="white"/>
+  <text x="145" y="419" fill="#6D28D9" font-family="Arial,sans-serif" font-size="12" font-weight="700">Explore events</text>
+  <text x="87" y="475" fill="#F5F3FF" font-family="Arial,sans-serif" font-size="18" font-weight="700">Coming up near you</text>
+  <text x="1019" y="474" fill="#C4B5FD" font-family="Arial,sans-serif" font-size="12">See calendar →</text>
+  <rect x="87" y="492" width="320" height="114" rx="15" fill="#2A1B43" stroke="#49315F"/>
+  <rect x="103" y="507" width="70" height="83" rx="11" fill="#FCE7F3"/>
+  <text x="118" y="534" fill="#BE185D" font-family="Arial,sans-serif" font-size="11" font-weight="700">MAY</text>
+  <text x="120" y="568" fill="#831843" font-family="Arial,sans-serif" font-size="27" font-weight="700">24</text>
+  <text x="190" y="530" fill="#F5F3FF" font-family="Arial,sans-serif" font-size="14" font-weight="700">Spring Music Fest</text>
+  <text x="190" y="554" fill="#B9A9D5" font-family="Arial,sans-serif" font-size="12">Live music · Main Quad</text>
+  <text x="190" y="578" fill="#C4B5FD" font-family="Arial,sans-serif" font-size="11">6:30 PM · 128 attending</text>
+  <rect x="423" y="492" width="320" height="114" rx="15" fill="#2A1B43" stroke="#49315F"/>
+  <rect x="439" y="507" width="70" height="83" rx="11" fill="#EDE9FE"/>
+  <text x="454" y="534" fill="#6D28D9" font-family="Arial,sans-serif" font-size="11" font-weight="700">MAY</text>
+  <text x="456" y="568" fill="#4C1D95" font-family="Arial,sans-serif" font-size="27" font-weight="700">29</text>
+  <text x="526" y="530" fill="#F5F3FF" font-family="Arial,sans-serif" font-size="14" font-weight="700">Design &amp; Tech Meetup</text>
+  <text x="526" y="554" fill="#B9A9D5" font-family="Arial,sans-serif" font-size="12">Networking · Innovation Hall</text>
+  <text x="526" y="578" fill="#C4B5FD" font-family="Arial,sans-serif" font-size="11">5:00 PM · 64 attending</text>
+  <rect x="759" y="492" width="357" height="114" rx="15" fill="#2A1B43" stroke="#49315F"/>
+  <rect x="775" y="507" width="70" height="83" rx="11" fill="#FEF3C7"/>
+  <text x="790" y="534" fill="#B45309" font-family="Arial,sans-serif" font-size="11" font-weight="700">JUN</text>
+  <text x="792" y="568" fill="#78350F" font-family="Arial,sans-serif" font-size="27" font-weight="700">03</text>
+  <text x="862" y="530" fill="#F5F3FF" font-family="Arial,sans-serif" font-size="14" font-weight="700">Community Food Fair</text>
+  <text x="862" y="554" fill="#B9A9D5" font-family="Arial,sans-serif" font-size="12">Food &amp; culture · Central Lawn</text>
+  <text x="862" y="578" fill="#C4B5FD" font-family="Arial,sans-serif" font-size="11">12:00 PM · Free entry</text>
+</svg>

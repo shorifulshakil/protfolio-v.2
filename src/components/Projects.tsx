@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Image from "next/image";
 import { ExternalLink, Layers } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
@@ -19,7 +20,7 @@ const projectsData: Project[] = [
     title: "eBazarHut",
     description:
       "A modernonline shop management system built with the MERN stack, featuring a sleek UI, robust backend, and seamless user experience for efficient product management.",
-    image: "/avatar.png",
+    image: "/projects/ebazarhut.svg",
     tags: ["C#", "TypeScript", "Python", "PLpgSQL", ".NET Framework", "Vercel"],
     category: "next",
     github: "https://github.com/shorifulshakil/eBazarHut--C--Project",
@@ -28,7 +29,7 @@ const projectsData: Project[] = [
     title: "UniversityBusTracking",
     description:
       "A web-based bus tracking system developed using React.js and Next.js, designed to help university students and staff track buses in real time. The system provides an easy-to-use interface for viewing bus locations, routes, schedules, and essential transportation information.",
-    image: "/avatar.png",
+    image: "/projects/university-bus-tracking.svg",
     tags: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
     category: "next",
     github: "https://github.com/shorifulshakil/UniversityBusTracking",
@@ -37,7 +38,7 @@ const projectsData: Project[] = [
     title: "Event-Management-Project-",
     description:
       "A web-based event management system developed using PHP, MySQL, and HTML, allowing users to register, log in, browse and book events, make payments, and manage their profiles. The system also includes event management and booking-related functionalities.",
-    image: "/avatar.png",
+    image: "/projects/event-management.svg",
     tags: ["PHP", "MySQL", "CSS", "Vercel"],
     category: "next",
     github: "https://github.com/shorifulshakil/Event-Management-Project-",
@@ -46,7 +47,7 @@ const projectsData: Project[] = [
     title: "Sifat-Enterprise-",
     description:
       "A system analysis and design project focused on analyzing business processes, identifying system requirements, and designing an efficient information system to improve organizational workflow and management.",
-    image: "/avatar.png",
+    image: "/projects/sifat-enterprise-preview.svg",
     tags: ["Java Script", "TypeScript", "PLpgSQL", "Vercel"],
     category: "next",
     github: "https://github.com/shorifulshakil/system-Analysis-project---sifat-enterprise-",
@@ -119,7 +120,16 @@ export default function Projects() {
                   key={project.github}
                   className="group flex flex-col rounded-2xl border border-border bg-card overflow-hidden hover:shadow-xl hover:border-primary/20 transition-all duration-300 h-full"
                 >
-                  
+                  <div className="relative aspect-video w-full overflow-hidden bg-muted/20">
+                    <Image
+                      src={project.image}
+                      alt={`${project.title} preview`}
+                      fill
+                      sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                  </div>
+
                   {/* Project Body */}
                   <div className="p-6 flex flex-col flex-grow justify-between text-left">
                     <div>
