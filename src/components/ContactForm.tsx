@@ -115,7 +115,7 @@ export default function ContactForm() {
                   <div>
                     <span className="text-xs font-bold text-muted block mb-1">Email Address</span>
                     <a
-                      href="mailto:alex.carter.dev@gmail.com"
+                      href="mailto:shorif.work01@gmail.com"
                       className="text-sm font-semibold hover:text-primary transition-colors duration-200"
                     >
                       shorif.work01@gmail.com
