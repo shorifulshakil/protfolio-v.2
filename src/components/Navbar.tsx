@@ -2,21 +2,33 @@
 
 import React, { useState, useEffect } from "react";
 import { useTheme } from "next-themes";
-import { Sun, Moon, Menu, X, ArrowUpRight } from "lucide-react";
+import { Sun, Moon, Menu, X, ArrowUpRight, ChevronDown } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const navItems = [
   { name: "Home", href: "#home" },
   { name: "About", href: "#about" },
+  { name: "Experience", href: "#experience" },
   { name: "Skills", href: "#skills" },
   { name: "Projects", href: "#projects" },
   { name: "Contact", href: "#contact" },
+];
+
+const experienceItems = [
+  { name: "Work Experience", href: "#experience" },
+  { name: "Extracurricular", href: "#activities" },
+];
+
+const observedSections = [
+  ...navItems,
+  { name: "Extracurricular", href: "#activities" },
 ];
 
 export default function Navbar() {
   const [mounted, setMounted] = useState(false);
   const { theme, setTheme } = useTheme();
   const [isOpen, setIsOpen] = useState(false);
+  const [isExperienceOpen, setIsExperienceOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState("home");
 
@@ -30,7 +42,7 @@ export default function Navbar() {
       setScrolled(window.scrollY > 20);
 
       // Section highlighters
-      const sections = navItems.map((item) => {
+      const sections = observedSections.map((item) => {
         const el = document.querySelector(item.href);
         if (el) {
           const rect = el.getBoundingClientRect();
@@ -59,7 +71,10 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const toggleMenu = () => setIsOpen(!isOpen);
+  const toggleMenu = () => {
+    setIsOpen(!isOpen);
+    setIsExperienceOpen(false);
+  };
 
   if (!mounted) return null;
 
@@ -83,9 +98,52 @@ export default function Navbar() {
         </a>
 
         {/* Desktop Navigation */}
-        <nav className="hidden md:flex items-center gap-8">
+        <nav className="hidden lg:flex items-center gap-6">
           {navItems.map((item) => {
-            const isActive = activeSection === item.href.slice(1);
+            const isActive =
+              activeSection === item.href.slice(1) ||
+              (item.name === "Experience" && activeSection === "activities");
+
+            if (item.name === "Experience") {
+              return (
+                <div key={item.name} className="relative">
+                  <button
+                    type="button"
+                    aria-expanded={isExperienceOpen}
+                    aria-haspopup="true"
+                    onClick={() => setIsExperienceOpen(!isExperienceOpen)}
+                    className={`relative inline-flex items-center gap-1 text-sm font-medium py-1 transition-colors duration-200 ${
+                      isActive ? "text-primary" : "text-muted hover:text-foreground"
+                    }`}
+                  >
+                    Experience
+                    <ChevronDown className="w-3.5 h-3.5" />
+                    {isActive && (
+                      <motion.span
+                        layoutId="activeTab"
+                        className="absolute bottom-0 left-0 w-full h-[2px] bg-primary rounded-full"
+                        transition={{ type: "spring", stiffness: 380, damping: 30 }}
+                      />
+                    )}
+                  </button>
+                  {isExperienceOpen && (
+                    <div className="absolute left-0 top-full mt-3 min-w-48 rounded-xl border border-border bg-card p-2 shadow-xl">
+                      {experienceItems.map((experienceItem) => (
+                        <a
+                          key={experienceItem.name}
+                          href={experienceItem.href}
+                          onClick={() => setIsExperienceOpen(false)}
+                          className="block rounded-lg px-3 py-2 text-sm text-muted hover:bg-muted/20 hover:text-foreground transition-colors"
+                        >
+                          {experienceItem.name}
+                        </a>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              );
+            }
+
             return (
               <a
                 key={item.name}
@@ -108,7 +166,7 @@ export default function Navbar() {
         </nav>
 
         {/* Controls: Theme Switcher & Contact Button */}
-        <div className="hidden md:flex items-center gap-4">
+        <div className="hidden lg:flex items-center gap-4">
           <button
             onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
             className="p-2.5 rounded-xl border border-border bg-card hover:bg-muted/30 text-foreground transition-all duration-200 shadow-sm"
@@ -130,7 +188,7 @@ export default function Navbar() {
         </div>
 
         {/* Mobile Controls & Trigger */}
-        <div className="flex items-center gap-3 md:hidden">
+        <div className="flex items-center gap-3 lg:hidden">
           <button
             onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
             className="p-2 rounded-xl border border-border bg-card text-foreground"
@@ -161,23 +219,65 @@ export default function Navbar() {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.25, ease: "easeInOut" }}
-            className="md:hidden border-b border-border bg-background/95 backdrop-blur-md absolute top-full left-0 w-full overflow-hidden shadow-lg"
+            className="lg:hidden border-b border-border bg-background/95 backdrop-blur-md absolute top-full left-0 w-full overflow-hidden shadow-lg"
           >
             <div className="flex flex-col gap-4 p-6">
-              {navItems.map((item) => (
-                <a
-                  key={item.name}
-                  href={item.href}
-                  onClick={() => setIsOpen(false)}
-                  className={`text-base font-semibold py-2 border-b border-border/40 last:border-0 ${
-                    activeSection === item.href.slice(1)
-                      ? "text-primary"
-                      : "text-muted hover:text-foreground"
-                  }`}
-                >
-                  {item.name}
-                </a>
-              ))}
+              {navItems.map((item) => {
+                const isActive =
+                  activeSection === item.href.slice(1) ||
+                  (item.name === "Experience" && activeSection === "activities");
+
+                if (item.name === "Experience") {
+                  return (
+                    <div key={item.name} className="border-b border-border/40 pb-2">
+                      <button
+                        type="button"
+                        aria-expanded={isExperienceOpen}
+                        onClick={() => setIsExperienceOpen(!isExperienceOpen)}
+                        className={`flex w-full items-center justify-between py-2 text-base font-semibold ${
+                          isActive ? "text-primary" : "text-muted hover:text-foreground"
+                        }`}
+                      >
+                        Experience
+                        <ChevronDown className="w-4 h-4" />
+                      </button>
+                      {isExperienceOpen && (
+                        <div className="flex flex-col pl-4">
+                          {experienceItems.map((experienceItem) => (
+                            <a
+                              key={experienceItem.name}
+                              href={experienceItem.href}
+                              onClick={() => {
+                                setIsOpen(false);
+                                setIsExperienceOpen(false);
+                              }}
+                              className="py-2 text-sm text-muted hover:text-foreground"
+                            >
+                              {experienceItem.name}
+                            </a>
+                          ))}
+                        </div>
+                      )}
+                    </div>
+                  );
+                }
+
+                return (
+                  <a
+                    key={item.name}
+                    href={item.href}
+                    onClick={() => {
+                      setIsOpen(false);
+                      setIsExperienceOpen(false);
+                    }}
+                    className={`text-base font-semibold py-2 border-b border-border/40 last:border-0 ${
+                      isActive ? "text-primary" : "text-muted hover:text-foreground"
+                    }`}
+                  >
+                    {item.name}
+                  </a>
+                );
+              })}
               <a
                 href="#contact"
                 onClick={() => setIsOpen(false)}

@@ -1,6 +1,8 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
+import Experience from "@/components/Experience";
+import Extracurricular from "@/components/Extracurricular";
 import Skills from "@/components/Skills";
 import Projects from "@/components/Projects";
 import ContactForm from "@/components/ContactForm";
@@ -16,6 +18,8 @@ export default function Home() {
       <main className="flex-grow">
         <Hero />
         <About />
+        <Experience />
+        <Extracurricular />
         <Skills />
         <Projects />
         <ContactForm />
