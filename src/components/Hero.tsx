@@ -157,9 +157,9 @@ export default function Hero() {
                 <span className="text-indigo-400">const</span>{" "}
                 <span className="text-teal-400">developer</span> = {"{"}
                 {"\n"}  name: <span className="text-emerald-400">&quot;Shoriful Shakil&quot;</span>,
-                {"\n"}  role: <span className="text-emerald-400">&quot;MERN Stack Developer&quot;</span>,
+                {"\n"}  role: <span className="text-emerald-400">&quot;Flutter Developer&quot;</span>,
                 {"\n"}  skills: [
-                {"\n"}    <span className="text-emerald-400">&quot;TypeScript&quot;</span>,{" "}
+                {"\n"}    <span className="text-emerald-400">&quot;Dart&quot;</span>,{" "}
                 <span className="text-emerald-400">&quot;React&quot;</span>,{" "}
                 <span className="text-emerald-400">&quot;Next.js&quot;</span>,
                 {"\n"}    <span className="text-emerald-400">&quot;Node.js&quot;</span>,{" "}
@@ -169,7 +169,7 @@ export default function Hero() {
                 {"\n"}  passion: <span className="text-emerald-400">&quot;Clean Code & Performance&quot;</span>,
                 {"\n"}  coffeeLover: <span className="text-amber-400">true</span>,
                 {"\n"}  readyToCode: () =&gt; {"{"}
-                {"\n"}    console.log(<span className="text-emerald-400">&quot;Let&apos;s build something amazing!&quot;</span>);
+                {"\n"}    console.log(<span className="text-emerald-400">&quot;Let&apos;s build an application!&quot;</span>);
                 {"\n"}  {"}"}
                 {"\n"}{"}"};
               </code>
